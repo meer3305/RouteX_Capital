@@ -1,6 +1,6 @@
 # RouteX Capital
 
-A comprehensive cross-border financial intelligence platform that combines risk assessment, news analysis, and smart money routing to help users make informed decisions about international transactions.
+A comprehensive cross border financial intelligence platform that combines risk assessment, news analysis, and smart money routing to help users make informed decisions about international transactions.
 
 ## 🌟 Overview
 
