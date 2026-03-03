@@ -7,8 +7,8 @@
 
 # # -------------------- LOAD ENV --------------------
 # # load_dotenv()
-# NEWSDATA_API_KEY = "pub_d6486cea97734c9a9306a14da146ffd7"
-# GEMINI_API_KEY = "AIzaSyAoglmyzcsR9UpqiqKit-H6lFbYqjnofzY"
+# NEWSDATA_API_KEY = "YOUR-NEWS-API-KEY"
+# GEMINI_API_KEY = "YOUR-GEMINI-API-KEY"
 
 # if not NEWSDATA_API_KEY:
 #     st.error("NEWSDATA_API_KEY missing in .env")
